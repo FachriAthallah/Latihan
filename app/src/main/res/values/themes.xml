@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Latihan" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.Latihan" parent="Base.Theme.Latihan" />
+
+    <style name="CustomTabText" parent="TextAppearance.Material3.TitleSmall">
+        android:textAllCaps="false"
+        android:textSize="16sp"
+        android:letterSpacing="0.02"
+        android:fontFamily="sans-serif-medium"
+    </style>
+</resources>

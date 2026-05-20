@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Palette Modern "Premium Dark Nature" -->
+    <color name="bg_main">#0F172A</color>        <!-- Deep Dark Blue/Slate -->
+    <color name="bg_card">#1E293B</color>        <!-- Lighter Slate for Cards -->
+    <color name="accent_primary">#2DD4BF</color>  <!-- Teal/Mint Modern -->
+    <color name="text_primary">#F8FAFC</color>   <!-- Off-White -->
+    <color name="text_secondary">#94A3B8</color> <!-- Muted Slate -->
+
+    <!-- Legacy support if needed -->
+    <color name="teal_primary">#2DD4BF</color>
+    <color name="bg_dark">#0F172A</color>
+    <color name="gray_text">#94A3B8</color>
+</resources>
